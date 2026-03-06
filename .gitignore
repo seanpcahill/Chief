@@ -1,0 +1,41 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.cursor/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Cache
+cache/
+.cache/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+token.json
+client_secret*.json
+
+# Local overrides (for users who want to keep personal changes untracked)
+local/
+*.local.md
+*.local.yaml
+.claude/settings.local.json
+
+# Personal data (not for public/shared repos)
+my-tasks.yaml
+goals.yaml
